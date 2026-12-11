@@ -1,0 +1,10 @@
+# Arabic shaping and right-to-left order for standard Tk 8.6 text widgets.
+arabic-reshaper>=3.0,<4
+python-bidi>=0.6,<1
+# Optional at runtime: missing pyttsx3/Arabic voices trigger WAV/beep fallback.
+pyttsx3>=2.98,<3; sys_platform == "win32"
+# Headset input (LSL) and live radio playback.
+pylsl>=1.16
+numpy>=1.23
+sounddevice>=0.4
+imageio-ffmpeg>=0.4
